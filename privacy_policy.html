@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Privacy Policy — Muslim Moments</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f7fb;
+      --text: #1a1c23;
+      --muted: #5b6072;
+      --accent: #1f8a5b;
+      --border: #e3e5ee;
+      --code: #eef0f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1020;
+        --surface: #161a2e;
+        --text: #e9ebf5;
+        --muted: #9aa0b8;
+        --accent: #4fd39a;
+        --border: #262b43;
+        --code: #1c2138;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 72px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    h1 { font-size: 1.9rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 {
+      font-size: 1.25rem;
+      margin: 36px 0 10px;
+      padding-top: 6px;
+      letter-spacing: -0.01em;
+    }
+    h3 { font-size: 1.05rem; margin: 22px 0 6px; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 1.25rem; }
+    li { margin: 6px 0; }
+    code {
+      background: var(--code);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    .note {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      font-size: 0.95rem;
+    }
+    .placeholder {
+      background: rgba(255, 196, 0, 0.12);
+      border: 1px dashed #d9a400;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 10px 0;
+      font-size: 0.95rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.93rem;
+      display: block;
+      overflow-x: auto;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 9px 11px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--surface); font-weight: 600; }
+    footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="muted">Muslim Moments &middot; Last updated: 7 December 2026</p>
+    </header>
+
+    <p>
+      Muslim Moments (&ldquo;the app&rdquo;) provides prayer times, a Qibla
+      compass, a Hijri calendar, Qur&rsquo;an reading and audio, daily
+      supplications, and nearby-mosque search. This policy explains exactly what
+      data the app accesses, why, and who receives it. We have written it to
+      reflect how the app actually behaves.
+    </p>
+
+    <div class="note">
+      <strong>In short:</strong> the app has no user accounts, shows no ads, and
+      contains no analytics or tracking software. The only personal data it
+      handles is your device location, which is used to calculate prayer times,
+      point the Qibla, and find nearby mosques. Your settings are stored only on
+      your device.
+    </div>
+
+    <h2>1. Information we access</h2>
+
+    <h3>Location</h3>
+    <p>
+      With your permission, the app uses your device&rsquo;s approximate and
+      precise location to:
+    </p>
+    <ul>
+      <li>calculate accurate daily prayer times for where you are;</li>
+      <li>determine the Qibla direction; and</li>
+      <li>find mosques near you when you open the nearby-mosques feature.</li>
+    </ul>
+    <p>
+      Location is only accessed while you are using the app (foreground). The app
+      does <strong>not</strong> request or use background location, and it does
+      not track your movements or build a location history.
+    </p>
+
+    <h3>Settings stored on your device</h3>
+    <p>
+      Your preferences — language, prayer calculation method, per-prayer adhan
+      sound (muted/unmuted), Hijri date adjustment, Friday-mode time, calendar
+      reminders, and similar — are stored locally on your device only, using the
+      operating system&rsquo;s standard app storage. They are not uploaded to us.
+    </p>
+
+    <h2>2. Third-party services</h2>
+    <p>
+      To provide its features, the app sends requests to the services below over
+      an encrypted (HTTPS) connection. Where noted, your location coordinates are
+      included so the service can return the right result. As with any internet
+      request, the receiving service also sees technical data such as your IP
+      address. We do not control these services; each has its own privacy policy.
+    </p>
+    <table>
+      <thead>
+        <tr><th>Service</th><th>Purpose</th><th>Location sent?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Aladhan API (aladhan.com)</td><td>Prayer-time calculation</td><td>Yes — coordinates</td></tr>
+        <tr><td>OpenStreetMap Overpass &amp; Nominatim</td><td>Nearby-mosque search and naming</td><td>Yes — coordinates</td></tr>
+        <tr><td>Islamic Network CDN (islamic.network)</td><td>Qur&rsquo;an recitation audio</td><td>No</td></tr>
+        <tr><td>QuranEnc (quranenc.com)</td><td>Qur&rsquo;an translations</td><td>No</td></tr>
+        <tr><td>Hisn Muslim (hisnmuslim.com)</td><td>Supplication (adhkar) content</td><td>No</td></tr>
+        <tr><td>Open Dua (opendua.org)</td><td>Du&rsquo;a content</td><td>No</td></tr>
+        <tr><td>OpenStreetMap (openstreetmap.org)</td><td>Opening a mosque location in a map (only when you tap)</td><td>No</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. What we do not do</h2>
+    <ul>
+      <li>No user accounts, sign-in, or profiles.</li>
+      <li>No advertising and no advertising identifiers.</li>
+      <li>No analytics, crash-reporting, or tracking SDKs.</li>
+      <li>We do not sell or rent your data, and we do not use it for marketing.</li>
+      <li>We do not operate servers that store your personal data.</li>
+    </ul>
+
+    <h2>4. Permissions the app may request</h2>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Why</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Location (while in use)</td><td>Prayer times, Qibla, nearby mosques</td></tr>
+        <tr><td>Notifications</td><td>Prayer-time and reminder notifications</td></tr>
+        <tr><td>Alarms &amp; reminders (exact alarms)</td><td>Deliver the adhan at the exact prayer time; optional — if declined, reminders still arrive, just less precisely</td></tr>
+        <tr><td>Run at startup</td><td>Re-schedule prayer reminders after the device restarts</td></tr>
+        <tr><td>Compass / body sensors</td><td>Qibla direction</td></tr>
+      </tbody>
+    </table>
+    <p>
+      You can grant or revoke any of these at any time in your device&rsquo;s
+      system settings. Revoking location or alarm permissions only reduces the
+      related feature&rsquo;s accuracy; it does not stop the rest of the app.
+    </p>
+
+    <h2>5. Data retention</h2>
+    <p>
+      Because the app stores your settings only on your device and keeps no
+      server-side copy of your data, there is nothing for us to retain or delete
+      on our side. Deleting the app removes all of its locally stored data from
+      your device. Data handled by the third-party services listed above is
+      retained according to each service&rsquo;s own policy.
+    </p>
+
+    <h2>6. Children</h2>
+    <p>
+      The app is suitable for a general audience and is not directed at children.
+      It does not knowingly collect personal information from children.
+    </p>
+
+    <h2>7. Your privacy rights</h2>
+    <p>
+      Depending on where you live, you may have rights to access, correct, or
+      delete personal data, or to object to or restrict its processing. Because
+      the app keeps your data on your own device and we hold no copy, you can
+      exercise these directly: review or clear the data by clearing the
+      app&rsquo;s storage or uninstalling it, and control location and
+      notification access through your device settings. For requests regarding
+      this app, contact us using the details below.
+    </p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>
+      We may update this policy to reflect changes in the app or in legal
+      requirements. The &ldquo;Last updated&rdquo; date at the top will change
+      accordingly. Significant changes will be reflected in an app update.
+    </p>
+
+    <h2>9. Contact</h2>
+    <div class="placeholder">
+      <strong>Before publishing:</strong> replace the line below with a real
+      contact method (email address or support page). Google Play requires a
+      working contact on the published policy. We have intentionally left this
+      blank rather than invent contact details.
+      <br /><br />
+      Contact: <code>[your support email or contact URL]</code>
+    </div>
+
+    <footer>
+      <p>
+        This document describes the data practices of the Muslim Moments mobile
+        application only. Third-party services referenced above are governed by
+        their own privacy policies.
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
